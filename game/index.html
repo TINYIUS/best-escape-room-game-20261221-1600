@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Clockmaker's Last Hour — an escape room</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <header id="titlebar">
+    <h1>The Clockmaker's Last Hour</h1>
+    <div id="locks" aria-label="door locks"></div>
+    <div id="clock-readout" aria-label="elapsed time">00:00</div>
+    <button id="hint-btn" type="button">Hint</button>
+    <button id="restart-btn" type="button">Restart</button>
+  </header>
+  <section id="room-wrap">
+    <canvas id="room" width="1280" height="640"></canvas>
+    <div id="toast" role="status"></div>
+    <div id="overlay" hidden></div>
+  </section>
+  <footer id="inventory-bar">
+    <span id="inventory-label">Inventory</span>
+    <div id="inventory"></div>
+    <p id="message">The door is chained, keyed and coded. The clock stopped at the hour she left.</p>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
